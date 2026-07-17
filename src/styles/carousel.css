@@ -1,0 +1,131 @@
+/* Slick Carousel Core */
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+/* ============================= */
+/* 🎯 Testimonial Carousel Style */
+/* ============================= */
+
+/* Dots */
+.testimonial-carousel .slick-dots {
+  bottom: -40px;
+}
+
+.testimonial-carousel .slick-dots li button:before {
+  font-size: 12px;
+  color: #FF7B35;
+  opacity: 0.5;
+}
+
+.testimonial-carousel .slick-dots li.slick-active button:before {
+  color: #FF7B35;
+  opacity: 1;
+}
+
+/* Arrows (only if enabled in settings) */
+.testimonial-carousel .slick-prev,
+.testimonial-carousel .slick-next {
+  width: 50px;
+  height: 50px;
+  z-index: 10;
+}
+
+.testimonial-carousel .slick-prev {
+  left: -60px;
+}
+
+.testimonial-carousel .slick-next {
+  right: -60px;
+}
+
+.testimonial-carousel .slick-prev:before,
+.testimonial-carousel .slick-next:before {
+  font-size: 50px;
+  color: #2B5BA6;
+  opacity: 0.7;
+}
+
+.testimonial-carousel .slick-prev:hover:before,
+.testimonial-carousel .slick-next:hover:before {
+  color: #FF7B35;
+  opacity: 1;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .testimonial-carousel .slick-prev {
+    left: -30px;
+  }
+
+  .testimonial-carousel .slick-next {
+    right: -30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  /*
+    Mobile requirement: ONLY 1 card should be visible.
+    Keep overflow hidden + remove side gutters so next slide doesn't "peek".
+  */
+  .testimonial-carousel .slick-list {
+    overflow: hidden;
+    margin: 0;
+  }
+
+  .testimonial-carousel .slick-slide {
+    padding: 0;
+  }
+
+  .testimonial-carousel .slick-prev,
+  .testimonial-carousel .slick-next {
+    width: 40px;
+    height: 40px;
+  }
+
+  .testimonial-carousel .slick-prev {
+    left: -20px;
+  }
+
+  .testimonial-carousel .slick-next {
+    right: -20px;
+  }
+
+  .testimonial-carousel .slick-prev:before,
+  .testimonial-carousel .slick-next:before {
+    font-size: 40px;
+  }
+}
+
+/* ============================= */
+/* 🔥 Layout Fix (IMPORTANT) */
+/* ============================= */
+
+/* Track alignment */
+.testimonial-carousel .slick-track {
+  display: flex !important;
+}
+
+/* Slide fix + spacing */
+.testimonial-carousel .slick-slide {
+  height: auto !important;
+  display: flex !important;
+  padding: 0 10px; /* spacing between cards */
+  box-sizing: border-box;
+}
+
+/* Inner wrapper fix */
+.testimonial-carousel .slick-slide > div {
+  width: 100%;
+  display: flex;
+}
+
+/* Card full height */
+.testimonial-carousel .slick-slide > div > div {
+  width: 100%;
+}
+
+/* Fix outer spacing */
+.testimonial-carousel .slick-list {
+  margin: 0 -10px;
+}
