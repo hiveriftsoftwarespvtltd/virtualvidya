@@ -1135,6 +1135,367 @@ export const colleges: College[] = [
       'Receive admission confirmation and LMS credentials'
     ],
     accreditations: ['UGC-DEB', 'NAAC A+', 'AICTE']
+  },
+  {
+    id: 'vit-online',
+    name: 'Vellore Institute of Technology (VIT)',
+    logo: 'vellore_logo.jfif',
+    rating: 4.8,
+    reviews: 3200,
+    courses: ['MBA', 'MSc', 'MCA'],
+    feeRange: { min: 144000, max: 180000 },
+    location: 'Vellore, Tamil Nadu',
+    mode: ['Online'],
+    description: 'Vellore Institute of Technology (VIT) is a premier institute in India, recognized for its excellence in education and research, offering top-tier online programs.',
+    highlights: [
+      'UGC Approved & NAAC A++ Accredited',
+      'Top Ranked in NIRF',
+      'World-class digital infrastructure',
+      'Industry-driven curriculum',
+      'Global alumni network'
+    ],
+    eligibility: {
+      'MBA': 'Bachelor\'s degree with minimum 50% marks',
+      'MSc': 'Bachelor\'s degree in relevant science stream with 50% marks',
+      'MCA': 'BCA or equivalent with Mathematics and 50% marks'
+    },
+    admissionProcess: [
+      'Register online on the official portal',
+      'Submit academic documents',
+      'Pay the application fee',
+      'Complete the verification process',
+      'Get admission confirmation'
+    ],
+    accreditations: ['UGC', 'NAAC A++', 'AICTE']
+  },
+  {
+    id: 'geu-online',
+    name: 'Graphic Era University (GEU)',
+    logo: 'graphic_era_logo.jfif',
+    rating: 4.7,
+    reviews: 2150,
+    courses: ['BBA', 'BCOM hons', 'BCA', 'MBA', 'MCA'],
+    feeRange: { min: 70000, max: 80000 },
+    location: 'Dehradun, Uttarakhand',
+    mode: ['Online'],
+    description: 'Graphic Era University (GEU) offers industry-aligned online programs with a focus on practical skills and global exposure.',
+    highlights: [
+      'UGC & NAAC A+ Accredited',
+      'Top Ranked in NIRF',
+      'Experienced Faculty',
+      'Excellent Placement Support'
+    ],
+    eligibility: {
+      'BBA': '10+2 from a recognized board',
+      'BCOM hons': '10+2 from a recognized board',
+      'BCA': '10+2 with Mathematics from a recognized board',
+      'MBA': 'Bachelor\'s degree with minimum 50% marks',
+      'MCA': 'BCA or equivalent with Mathematics and 50% marks'
+    },
+    admissionProcess: [
+      'Register online',
+      'Submit required documents',
+      'Pay the admission fee',
+      'Complete the enrollment process'
+    ],
+    accreditations: ['UGC', 'NAAC A+', 'AICTE']
+  },
+  {
+    id: 'adtu-online',
+    name: 'Assam Down Town University (ADTU)',
+    logo: 'assam_down_town_logo.png',
+    rating: 4.5,
+    reviews: 1850,
+    courses: ['BBA', 'BCA', 'MBA', 'MCA'],
+    feeRange: { min: 90000, max: 100000 },
+    location: 'Guwahati, Assam',
+    mode: ['Online'],
+    description: 'Assam Down Town University (ADTU) is one of the leading universities in North East India, offering modern curriculum and industry-oriented online programs.',
+    highlights: [
+      'UGC Approved',
+      'Industry-oriented curriculum',
+      'Strong placement support',
+      'Expert faculty members',
+      'Modern digital learning platform'
+    ],
+    eligibility: {
+      'BBA': '10+2 from a recognized board',
+      'BCA': '10+2 from a recognized board with Mathematics',
+      'MBA': "Bachelor's degree with minimum 50% marks",
+      'MCA': 'BCA or equivalent degree with minimum 50% marks'
+    },
+    admissionProcess: [
+      'Register online on the official portal',
+      'Fill out the application form',
+      'Pay the application fee (₹1,000)',
+      'Submit the required documents',
+      'Receive admission confirmation'
+    ],
+    accreditations: ['UGC', 'AICTE']
+  },
+  {
+    id: 'vgu-online',
+    name: 'Vivekanand Global University (VGU)',
+    logo: 'vivekanad_global_logo.png',
+    rating: 4.6,
+    reviews: 1950,
+    courses: ['BA', 'BBA', 'BCA', 'MA', 'MBA', 'MCA'],
+    feeRange: { min: 21600, max: 67500 },
+    location: 'Jaipur, Rajasthan',
+    mode: ['Online'],
+    description: 'Vivekanand Global University (VGU) provides globally recognized online degrees with a strong focus on practical skills and placements.',
+    highlights: [
+      'UGC & NAAC A+ Accredited',
+      'Industry Collaborations',
+      'Flexible Learning Paths',
+      'Affordable Fee Structures',
+      'Global Alumni Network'
+    ],
+    eligibility: {
+      'BA': '10+2 from a recognized board',
+      'BBA': '10+2 from a recognized board',
+      'BCA': '10+2 from a recognized board with Mathematics',
+      'MA': "Bachelor's degree from a recognized university",
+      'MBA': "Bachelor's degree with minimum 50% marks",
+      'MCA': 'BCA or equivalent degree with minimum 50% marks'
+    },
+    admissionProcess: [
+      'Register online on the official portal',
+      'Fill out the application form',
+      'Pay the registration fee (₹1,000)',
+      'Submit the required documents',
+      'Receive admission confirmation'
+    ],
+    accreditations: ['UGC', 'NAAC A+', 'AICTE']
+  },
+  {
+    id: 'dpu-pune-online',
+    name: 'Dr. D. Y. Patil Vidyapeeth (DPU) Pune Online',
+    logo: 'DY_patil_pune.png',
+    rating: 4.6,
+    reviews: 2150,
+    courses: ['BBA', 'MBA', 'MCA', 'Digital Marketing', 'HAHM'],
+    feeRange: { min: 28000, max: 250000 },
+    location: 'Pune, Maharashtra',
+    mode: ['Online'],
+    description: 'Dr. D. Y. Patil Vidyapeeth, Pune offers UGC entitled online degree and certificate programs with a focus on holistic development and industry relevance.',
+    highlights: [
+      'UGC Entitled Programs',
+      'NAAC A++ Accredited',
+      'Flexible Online Learning',
+      'Dedicated Placement Assistance',
+      'World-class digital infrastructure'
+    ],
+    eligibility: {
+      'BBA': '10+2 or equivalent from a recognized board',
+      'MBA': "Bachelor's degree with minimum 50% marks",
+      'MCA': "Bachelor's degree with Mathematics at 10+2 or graduation level",
+      'Digital Marketing': '10+2 pass or equivalent',
+      'HAHM': '10+2 pass or equivalent'
+    },
+    admissionProcess: [
+      'Register on the online portal',
+      'Submit academic documents',
+      'Pay the required program fee',
+      'Complete verification',
+      'Receive enrollment details'
+    ],
+    accreditations: ['UGC', 'NAAC A++', 'AICTE']
+  },
+  {
+    id: 'andhra-university-online',
+    name: 'Andhra University Online',
+    logo: 'andhra_university.jfif',
+    rating: 4.6,
+    reviews: 1950,
+    courses: ['MA', 'MBA', 'MCA'],
+    feeRange: { min: 57500, max: 76200 },
+    location: 'Visakhapatnam, Andhra Pradesh',
+    mode: ['Online'],
+    description: 'Andhra University is a premier higher education institution offering top-notch UGC-entitled online degree programs, blending traditional values with modern learning techniques.',
+    highlights: [
+      'UGC Entitled Programs',
+      'NAAC A++ Accredited',
+      'Top-Ranked State University',
+      'Interactive Online Learning Platform'
+    ],
+    eligibility: {
+      'MA': 'Bachelor\'s degree from a recognized university',
+      'MBA': 'Bachelor\'s degree with minimum 50% marks',
+      'MCA': 'BCA or Bachelor\'s degree with Mathematics at 10+2 level'
+    },
+    admissionProcess: [
+      'Fill up the online application form',
+      'Submit academic qualification credentials',
+      'Complete eligibility verification',
+      'Pay application and program fees',
+      'Access the learning dashboard'
+    ],
+    accreditations: ['UGC-DEB', 'NAAC A++', 'NIRF Ranked']
+  },
+  {
+    id: 'parul-university-online',
+    name: 'Parul University Online',
+    logo: 'parul.png',
+    rating: 4.5,
+    reviews: 1800,
+    courses: ['BA', 'BBA', 'BCA', 'MA', 'M.Com', 'M.Sc.', 'MSW', 'MCA', 'MBA'],
+    feeRange: { min: 40000, max: 99000 },
+    location: 'Vadodara, Gujarat',
+    mode: ['Online'],
+    description: 'Parul University offers dynamic, industry-aligned online programs designed to empower students with global perspectives and practical skills.',
+    highlights: [
+      'NAAC A++ Accredited',
+      'UGC Entitled Programs',
+      '100% Placement Assistance',
+      'Interactive Live Sessions & Rich E-Learning Material'
+    ],
+    eligibility: {
+      'BA': '10+2 from a recognized board',
+      'BBA': '10+2 from a recognized board',
+      'BCA': '10+2 from a recognized board',
+      'MA': 'Bachelor\'s degree from a recognized university',
+      'M.Com': 'B.Com or equivalent degree',
+      'M.Sc.': 'Bachelor\'s degree in relevant stream',
+      'MSW': 'Bachelor\'s degree in any discipline',
+      'MCA': 'BCA or Bachelor\'s degree with Mathematics',
+      'MBA': 'Bachelor\'s degree with minimum 50% marks'
+    },
+    admissionProcess: [
+      'Register on the university portal',
+      'Submit relevant academic documents',
+      'Complete verification process',
+      'Pay program fees online',
+      'Receive admission confirmation and LMS access'
+    ],
+    accreditations: ['UGC', 'NAAC A++', 'AICTE']
+  },
+  {
+    id: 'bennett-university-online',
+    name: 'Bennett University Online',
+    logo: 'bennett.jfif',
+    rating: 4.6,
+    reviews: 1400,
+    courses: ['BBA', 'MBA'],
+    feeRange: { min: 150000, max: 210000 },
+    location: 'Greater Noida, Uttar Pradesh',
+    mode: ['Online'],
+    description: 'Bennett University, backed by the Times Group, offers contemporary online programs with a strong focus on industry readiness, practical skills, and global business strategies.',
+    highlights: [
+      'UGC Entitled Programs',
+      'Times Group Legacy',
+      'Strong Industry Connect & Placements',
+      'Modern Interactive Learning Platform'
+    ],
+    eligibility: {
+      'BBA': '10+2 from a recognized board',
+      'MBA': 'Bachelor\'s degree from a recognized university'
+    },
+    admissionProcess: [
+      'Apply online through the admission portal',
+      'Upload academic records and KYC documents',
+      'Complete profile evaluation',
+      'Submit down payment/program fees',
+      'Onboarding and commencement of classes'
+    ],
+    accreditations: ['UGC', 'AICTE']
+  },
+  {
+    id: 'alliance-university-online',
+    name: 'Alliance University Online',
+    logo: 'alliance.jfif',
+    rating: 4.5,
+    reviews: 1350,
+    courses: ['BBA', 'B.Com', 'MBA'],
+    feeRange: { min: 90000, max: 175000 },
+    location: 'Bengaluru, Karnataka',
+    mode: ['Online'],
+    description: 'Alliance University is a renowned private university recognized for its excellence in education, offering dynamic online programs designed to foster leadership and innovation.',
+    highlights: [
+      'UGC Entitled & AICTE Approved Programs',
+      'Extensive Scholarship Matrix',
+      'Global Alumni Network',
+      'Industry-Integrated Curriculum'
+    ],
+    eligibility: {
+      'BBA': '10+2 from a recognized board',
+      'B.Com': '10+2 from a recognized board',
+      'MBA': 'Bachelor\'s degree from a recognized university'
+    },
+    admissionProcess: [
+      'Register and submit the online application form',
+      'Provide academic transcripts and documents',
+      'Undergo eligibility review',
+      'Pay the registration and program fees',
+      'Receive enrollment details and access LMS'
+    ],
+    accreditations: ['UGC', 'AICTE', 'NAAC Accredited']
+  },
+  {
+    id: 'upes-online-university',
+    name: 'UPES Online University',
+    logo: 'UPES_logo.png',
+    rating: 4.4,
+    reviews: 1200,
+    courses: ['MBA', 'BBA', 'MCA', 'BCA', 'Certificate'],
+    feeRange: { min: 25000, max: 220000 },
+    location: 'Dehradun, Uttarakhand',
+    mode: ['Online'],
+    description: 'UPES Online offers specialized, industry-focused programs in energy, IT, management, and more. It is designed for working professionals to upgrade their skills and advance their careers.',
+    highlights: [
+      'Domain-Focused Specializations',
+      'Interactive Online Learning',
+      'Industry-Aligned Curriculum',
+      'Experienced Faculty'
+    ],
+    eligibility: {
+      'BBA': '10+2 from a recognized board',
+      'BCA': '10+2 from a recognized board',
+      'MBA': 'Bachelor\'s degree from a recognized university',
+      'MCA': 'Bachelor\'s degree in relevant field',
+      'Certificate': 'Varies based on specific certification'
+    },
+    admissionProcess: [
+      'Fill up the online application form',
+      'Submit academic qualification credentials',
+      'Complete eligibility verification',
+      'Pay application and program fees',
+      'Access the learning dashboard'
+    ],
+    accreditations: ['UGC', 'NAAC A']
+  },
+  {
+    id: 'christ-university-online',
+    name: 'Christ University Online (Delhi NCR)',
+    logo: 'christ_logo.jfif',
+    rating: 4.6,
+    reviews: 1550,
+    courses: ['BCom', 'BCA', 'MCA', 'MA', 'MSc'],
+    feeRange: { min: 75000, max: 275000 },
+    location: 'Delhi NCR, Ghaziabad',
+    mode: ['Online'],
+    description: 'Christ University Delhi NCR Campus offers rigorous and holistic online degree programs aimed at academic excellence and shaping ethical leaders for the future.',
+    highlights: [
+      'UGC Recognized Programs',
+      'Flexible EMI Options',
+      'Strong Academic Heritage',
+      'Dedicated Placement Assistance'
+    ],
+    eligibility: {
+      'BCom': '10+2 from a recognized board',
+      'BCA': '10+2 from a recognized board',
+      'MCA': 'Bachelor\'s degree with Mathematics',
+      'MA': 'Bachelor\'s degree from a recognized university',
+      'MSc': 'Bachelor\'s degree in relevant field'
+    },
+    admissionProcess: [
+      'Register and verify email on the admission portal',
+      'Fill detailed application and pay application fee',
+      'Upload academic documents for eligibility check',
+      'Pay admission and first installment fees',
+      'Receive official ID and LMS access'
+    ],
+    accreditations: ['UGC', 'NAAC A']
   }
 ];
 

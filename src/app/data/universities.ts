@@ -383,6 +383,30 @@ export const universities: University[] = [
     ugcApproved: true,
     emiAvailable: true,
     logoUrl: logoImages[5]
+  },
+  {
+    id: 'vit-online',
+    name: 'Vellore Institute of Technology (VIT)',
+    rating: 4.8,
+    reviews: 3200,
+    courses: 3,
+    feesMin: 144000,
+    feesMax: 180000,
+    ugcApproved: true,
+    emiAvailable: true,
+    logoUrl: 'https://vit.ac.in/sites/default/files/vit-logo.png'
+  },
+  {
+    id: 'geu-online',
+    name: 'Graphic Era University (GEU)',
+    rating: 4.7,
+    reviews: 2150,
+    courses: 5,
+    feesMin: 70000,
+    feesMax: 80000,
+    ugcApproved: true,
+    emiAvailable: true,
+    logoUrl: 'https://geu.ac.in/wp-content/uploads/2023/12/geu-logo.svg'
   }
 ];
 
@@ -515,6 +539,40 @@ export const universityDetailedFees: Record<string, FeeDetail[]> = {
     { sn: 3, programName: 'BBA - Business Analytics (2nd & 3rd Year)', registrationFee: 1200, tuitionFeePerYear: 30000, examinationFeePerYear: 800, alumniFee: 0, totalProgramFee: 145000, duration: '3 Years' },
     { sn: 4, programName: 'MBA', registrationFee: 1200, tuitionFeePerYear: 55000, examinationFeePerYear: 0, alumniFee: 105000, totalProgramFee: 196000, duration: '2 Years' },
     { sn: 5, programName: 'MBA WX (Working Executives)', registrationFee: 1500, tuitionFeePerYear: 0, examinationFeePerYear: 2500, alumniFee: 0, totalProgramFee: 400000, duration: '2 Years' }
+  ],
+  'vit-online': [
+    { sn: 1, programName: 'MBA', registrationFee: 2360, tuitionFeePerYear: 81000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 162000, duration: '2 Years' },
+    { sn: 2, programName: 'MSc', registrationFee: 2360, tuitionFeePerYear: 76500, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 153000, duration: '2 Years' },
+    { sn: 3, programName: 'MCA', registrationFee: 2360, tuitionFeePerYear: 72000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 144000, duration: '2 Years' }
+  ],
+  'geu-online': [
+    { sn: 1, programName: 'BBA', registrationFee: 0, tuitionFeePerYear: 21500, examinationFeePerYear: 1500, alumniFee: 2000, totalProgramFee: 75000, duration: '3 Years' },
+    { sn: 2, programName: 'BCOM hons', registrationFee: 0, tuitionFeePerYear: 21500, examinationFeePerYear: 1500, alumniFee: 2000, totalProgramFee: 75000, duration: '3 Years' },
+    { sn: 3, programName: 'BCA', registrationFee: 0, tuitionFeePerYear: 21500, examinationFeePerYear: 1500, alumniFee: 2000, totalProgramFee: 75000, duration: '3 Years' },
+    { sn: 4, programName: 'MBA', registrationFee: 0, tuitionFeePerYear: 35000, examinationFeePerYear: 2500, alumniFee: 2500, totalProgramFee: 80000, duration: '2 Years' },
+    { sn: 5, programName: 'MCA', registrationFee: 0, tuitionFeePerYear: 30000, examinationFeePerYear: 2500, alumniFee: 2500, totalProgramFee: 70000, duration: '2 Years' }
+  ],
+  'adtu-online': [
+    { sn: 1, programName: 'BBA', registrationFee: 1000, tuitionFeePerYear: 15000, examinationFeePerYear: 0, alumniFee: 45000, totalProgramFee: 91000, duration: '3 Years' },
+    { sn: 2, programName: 'BCA', registrationFee: 1000, tuitionFeePerYear: 15000, examinationFeePerYear: 0, alumniFee: 45000, totalProgramFee: 91000, duration: '3 Years' },
+    { sn: 3, programName: 'MBA', registrationFee: 1000, tuitionFeePerYear: 25000, examinationFeePerYear: 0, alumniFee: 50000, totalProgramFee: 101000, duration: '2 Years' },
+    { sn: 4, programName: 'MCA', registrationFee: 1000, tuitionFeePerYear: 22500, examinationFeePerYear: 0, alumniFee: 45000, totalProgramFee: 91000, duration: '2 Years' }
+  ],
+  'vgu-online': [
+    { sn: 1, programName: 'BA', registrationFee: 1000, tuitionFeePerYear: 24000, examinationFeePerYear: 3000, alumniFee: 0, totalProgramFee: 61200, duration: '3 Years' },
+    { sn: 2, programName: 'BBA', registrationFee: 1000, tuitionFeePerYear: 44000, examinationFeePerYear: 3000, alumniFee: 0, totalProgramFee: 112200, duration: '3 Years' },
+    { sn: 3, programName: 'BCA', registrationFee: 1000, tuitionFeePerYear: 44000, examinationFeePerYear: 3000, alumniFee: 0, totalProgramFee: 112200, duration: '3 Years' },
+    { sn: 4, programName: 'MA', registrationFee: 1000, tuitionFeePerYear: 36000, examinationFeePerYear: 3000, alumniFee: 0, totalProgramFee: 61200, duration: '2 Years' },
+    { sn: 5, programName: 'MBA', registrationFee: 1000, tuitionFeePerYear: 75000, examinationFeePerYear: 3000, alumniFee: 0, totalProgramFee: 127500, duration: '2 Years' },
+    { sn: 6, programName: 'MCA', registrationFee: 1000, tuitionFeePerYear: 75000, examinationFeePerYear: 3000, alumniFee: 0, totalProgramFee: 127500, duration: '2 Years' }
+  ],
+  'dpu-pune-online': [
+    { sn: 1, programName: 'BBA', registrationFee: 0, tuitionFeePerYear: 48467, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 145400, duration: '3 Years' },
+    { sn: 2, programName: 'MBA', registrationFee: 0, tuitionFeePerYear: 94700, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 189400, duration: '2 Years' },
+    { sn: 3, programName: 'MBA Working Professional', registrationFee: 0, tuitionFeePerYear: 125000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 250000, duration: '2 Years' },
+    { sn: 4, programName: 'MCA', registrationFee: 0, tuitionFeePerYear: 70000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 140000, duration: '2 Years' },
+    { sn: 5, programName: 'Digital Marketing', registrationFee: 0, tuitionFeePerYear: 28000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 28000, duration: 'Certificate' },
+    { sn: 6, programName: 'HAHM', registrationFee: 0, tuitionFeePerYear: 28000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 28000, duration: 'Certificate' }
   ]
 };
 

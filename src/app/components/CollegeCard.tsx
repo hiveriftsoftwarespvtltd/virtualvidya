@@ -274,10 +274,10 @@ export function CollegeCard({ college }: CollegeCardProps) {
   return (
     <>
       <Card
-        className="h-full hover:shadow-xl transition-all duration-300 cursor-pointer border"
+        className="h-full hover:shadow-xl transition-all duration-300 cursor-pointer border flex flex-col"
         onClick={handleCardClick}
       >
-        <CardContent className="p-6">
+        <CardContent className="p-6 flex-grow">
 
           <div className="flex items-center gap-4 mb-4">
             <img
@@ -290,7 +290,11 @@ export function CollegeCard({ college }: CollegeCardProps) {
                     ).href
               }
               alt={college.name}
-              className="max-h-10 object-contain"
+              className="w-16 h-12 object-contain flex-shrink-0"
+              onError={(e) => {
+                e.currentTarget.src =
+                  "https://via.placeholder.com/80x50?text=Logo";
+              }}
             />
 
             <div className="flex-1 min-w-0">
