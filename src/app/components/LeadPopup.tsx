@@ -980,6 +980,7 @@ import { useState } from "react";
 import { courses } from "../data/colleges";
 import { CheckCircle } from "lucide-react";
 import Swal from "sweetalert2";
+import { API_ENDPOINTS } from "../config/api";
 
 interface LeadPopupProps {
   open: boolean;
@@ -1125,7 +1126,7 @@ export function LeadPopup({
 
     try {
       const response = await fetch(
-        "https://virtualvidya.in/college-api/api/leads",
+        API_ENDPOINTS.APPLY_FORM,
         {
           method: "POST",
 
@@ -1134,12 +1135,11 @@ export function LeadPopup({
           },
 
           body: JSON.stringify({
-            full_name: formData.name,
+            universityName: collegeName || "General University",
+            fullName: formData.name,
             email: formData.email,
-            phone: formData.phone,
-            course: formData.course,
-            college_name: collegeName,
-            college_id: collegeId,
+            phoneNumber: formData.phone,
+            interestedCourse: formData.course,
           }),
         }
       );

@@ -32,6 +32,7 @@ import { courses as staticCourses, colleges as staticColleges } from "../data/co
 import { useState, useEffect } from "react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import Swal from "sweetalert2";
+import { API_ENDPOINTS } from "../config/api";
 
 export function ContactPage() {
   const [formData, setFormData] = useState({
@@ -128,19 +129,21 @@ const handleSubmit = async (e: React.FormEvent) => {
 
   try {
     const response = await fetch(
-      "https://virtualvidya.in/api/v1/enquiry.php",
+      API_ENDPOINTS.COUNSELING_FORM,
       {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          name: formData.name,
+          fullName: formData.name,
           email: formData.email,
-          phone: formData.phone, // only 10 digit
-          course: formData.course,
-          interestedCollege: formData.interestedColleges,
-          otherCollege: formData.otherCollege,
+          phoneNumber: formData.phone,
+          interestedCourse: formData.course,
+          interestedColleges:
+            formData.interestedColleges === "other"
+              ? formData.otherCollege
+              : formData.interestedColleges,
           message: formData.message,
         }),
       }
@@ -157,7 +160,7 @@ const handleSubmit = async (e: React.FormEvent) => {
       throw new Error("Invalid server response format");
     }
 
-    if (result.status) {
+    if (result.success || response.ok) {
       Swal.fire({
         icon: "success",
         title: "Success!",

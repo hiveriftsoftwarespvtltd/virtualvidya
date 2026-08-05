@@ -30,6 +30,7 @@ import {
   SelectValue,
 } from "../components/ui/select";
 import Swal from "sweetalert2";
+import { API_ENDPOINTS } from "../config/api";
 import {
   Accordion,
   AccordionContent,
@@ -315,19 +316,18 @@ export function CollegeDetailPage() {
 
     try {
       const response = await fetch(
-        "https://virtualvidya.in/college-api/api/leads",
+        API_ENDPOINTS.APPLY_FORM,
         {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
           },
           body: JSON.stringify({
-            full_name: sidebarName,
+            universityName: college.name,
+            fullName: sidebarName,
             email: "notprovided@virtualvidya.com",
-            phone: sidebarPhone,
-            course: sidebarCourse,
-            college_name: college.name,
-            college_id: college.id,
+            phoneNumber: sidebarPhone,
+            interestedCourse: sidebarCourse,
           }),
         }
       );
