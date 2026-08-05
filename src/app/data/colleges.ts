@@ -1496,6 +1496,104 @@ export const colleges: College[] = [
       'Receive official ID and LMS access'
     ],
     accreditations: ['UGC', 'NAAC A']
+  },
+  {
+    id: 'gla-online',
+    name: 'GLA University Online',
+    logo: 'https://www.gla.ac.in/images/gla-university-logo.png',
+    rating: 4.6,
+    reviews: 1450,
+    courses: ['B.Com', 'BCA', 'MCA', 'BBA', 'MBA'],
+    feeRange: { min: 71300, max: 105300 },
+    location: 'Mathura, Uttar Pradesh',
+    mode: ['Online'],
+    description: 'GLA University Online provides industry-aligned undergraduate and postgraduate programs with top-tier digital infrastructure.',
+    highlights: [
+      'UGC Approved & NAAC A+ Accredited',
+      'Industry-aligned curriculum',
+      'Advanced digital learning platform',
+      'Dedicated placement assistance'
+    ],
+    eligibility: {
+      'B.Com': '10+2 passing from a recognized board',
+      'BCA': '10+2 passing from a recognized board',
+      'MCA': 'BCA/Bachelor\'s degree with Math',
+      'BBA': '10+2 passing from a recognized board',
+      'MBA': 'Bachelor\'s degree in any discipline with minimum 50% marks'
+    },
+    admissionProcess: [
+      'Fill up the registration form online',
+      'Upload qualification details and required documents',
+      'Pay program fee online',
+      'Access university LMS and start class sessions'
+    ],
+    accreditations: ['UGC', 'NAAC A+', 'AICTE']
+  },
+  {
+    id: 'shoolini',
+    name: 'Shoolini University Online',
+    logo: 'https://shooliniuniversity.com/assets/images/logo.png',
+    rating: 4.8,
+    reviews: 800,
+    courses: ['BBA', 'BCA', 'B.Com', 'MBA', 'MCA', 'M.Sc', 'MA'],
+    feeRange: { min: 60000, max: 180000 },
+    location: 'Solan, Himachal Pradesh',
+    mode: ['Online'],
+    description: 'Shoolini University is a research-driven private university recognized for its excellence in academics, research, and innovation.',
+    highlights: [
+      'UGC Approved & NAAC Accredited',
+      'Top Private University in India',
+      'Pay After Placement (PAP) Options available',
+      'Scholarships available up to 38.5%'
+    ],
+    eligibility: {
+      'BBA': '10+2 passing from a recognized board',
+      'BCA': '10+2 passing from a recognized board',
+      'B.Com': '10+2 passing from a recognized board',
+      'MBA': 'Bachelor\'s degree with minimum 50% marks',
+      'MCA': 'BCA/Bachelor\'s degree with Math',
+      'M.Sc': 'Bachelor\'s degree in relevant field',
+      'MA': 'Bachelor\'s degree'
+    },
+    admissionProcess: [
+      'Fill up the registration form online',
+      'Upload qualification details and required documents',
+      'Pay program fee online',
+      'Access university LMS and start class sessions'
+    ],
+    accreditations: ['UGC', 'NAAC', 'AICTE']
+  },
+  {
+    id: 'jaypee-online',
+    name: 'Jaypee University Online',
+    logo: 'jaypee_logo.jfif',
+    rating: 4.5,
+    reviews: 650,
+    courses: ['BBA', 'BCA', 'B.Com', 'MBA', 'MCA'],
+    feeRange: { min: 80000, max: 200000 },
+    location: 'Anoopshahr, Uttar Pradesh',
+    mode: ['Online'],
+    description: 'Jaypee University is a premier institution offering high-quality, industry-focused online undergraduate and postgraduate programs.',
+    highlights: [
+      'UGC Approved',
+      'Industry-oriented Curriculum',
+      'Advanced Learning Management System',
+      'Strong Corporate Connect'
+    ],
+    eligibility: {
+      'BBA': '10+2 passing from a recognized board',
+      'BCA': '10+2 passing from a recognized board',
+      'B.Com': '10+2 passing from a recognized board',
+      'MBA': 'Bachelor\'s degree with minimum 50% marks',
+      'MCA': 'BCA/Bachelor\'s degree with Mathematics'
+    },
+    admissionProcess: [
+      'Fill up the registration form online',
+      'Upload academic documents for verification',
+      'Pay program fee online',
+      'Receive enrollment credentials'
+    ],
+    accreditations: ['UGC']
   }
 ];
 

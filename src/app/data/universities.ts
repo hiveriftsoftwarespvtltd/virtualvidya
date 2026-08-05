@@ -407,6 +407,30 @@ export const universities: University[] = [
     ugcApproved: true,
     emiAvailable: true,
     logoUrl: 'https://geu.ac.in/wp-content/uploads/2023/12/geu-logo.svg'
+  },
+  {
+    id: 'gla-online',
+    name: 'GLA University Online',
+    rating: 4.6,
+    reviews: 1450,
+    courses: 5,
+    feesMin: 71300,
+    feesMax: 105300,
+    ugcApproved: true,
+    emiAvailable: true,
+    logoUrl: 'https://www.gla.ac.in/images/gla-university-logo.png'
+  },
+  {
+    id: 'jaypee-online',
+    name: 'Jaypee University Online',
+    rating: 4.5,
+    reviews: 650,
+    courses: 5,
+    feesMin: 80000,
+    feesMax: 200000,
+    ugcApproved: true,
+    emiAvailable: false,
+    logoUrl: 'jaypee_logo.jfif'
   }
 ];
 
@@ -419,6 +443,10 @@ export interface FeeDetail {
   alumniFee: number;
   totalProgramFee: number;
   duration: string;
+  standardFee?: number;
+  scholarshipPercentage?: string;
+  feesAfterScholarship?: number;
+  semesterFee?: number;
 }
 
 export const universityDetailedFees: Record<string, FeeDetail[]> = {
@@ -573,7 +601,30 @@ export const universityDetailedFees: Record<string, FeeDetail[]> = {
     { sn: 4, programName: 'MCA', registrationFee: 0, tuitionFeePerYear: 70000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 140000, duration: '2 Years' },
     { sn: 5, programName: 'Digital Marketing', registrationFee: 0, tuitionFeePerYear: 28000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 28000, duration: 'Certificate' },
     { sn: 6, programName: 'HAHM', registrationFee: 0, tuitionFeePerYear: 28000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 28000, duration: 'Certificate' }
-  ]
+  ],
+  'gla-online': [
+    { sn: 1, programName: 'B.Com (Hons.)', registrationFee: 500, tuitionFeePerYear: 20000, examinationFeePerYear: 3000, alumniFee: 1800, totalProgramFee: 71300, duration: '3 Years' },
+    { sn: 2, programName: 'BCA', registrationFee: 500, tuitionFeePerYear: 29500, examinationFeePerYear: 3000, alumniFee: 1800, totalProgramFee: 99800, duration: '3 Years' },
+    { sn: 3, programName: 'MCA', registrationFee: 500, tuitionFeePerYear: 43000, examinationFeePerYear: 3000, alumniFee: 1800, totalProgramFee: 94300, duration: '2 Years' },
+    { sn: 4, programName: 'BBA', registrationFee: 500, tuitionFeePerYear: 29500, examinationFeePerYear: 3000, alumniFee: 1800, totalProgramFee: 99800, duration: '3 Years' },
+    { sn: 5, programName: 'MBA', registrationFee: 500, tuitionFeePerYear: 48500, examinationFeePerYear: 3000, alumniFee: 1800, totalProgramFee: 105300, duration: '2 Years' }
+  ],
+  'shoolini': [
+    { sn: 1, programName: 'BBA (PAP)', registrationFee: 500, standardFee: 135000, scholarshipPercentage: '17.00%', feesAfterScholarship: 112050, tuitionFeePerYear: 30000, semesterFee: 15000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 90000, duration: '3 Years' },
+    { sn: 2, programName: 'BBA (Non PAP)', registrationFee: 500, standardFee: 135000, scholarshipPercentage: '29.00%', feesAfterScholarship: 95850, tuitionFeePerYear: 32000, semesterFee: 16000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 96000, duration: '3 Years' },
+    { sn: 3, programName: 'BCA (PAP)', registrationFee: 500, standardFee: 135000, scholarshipPercentage: '17.00%', feesAfterScholarship: 112050, tuitionFeePerYear: 30000, semesterFee: 15000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 90000, duration: '3 Years' },
+    { sn: 4, programName: 'BCA (Non PAP)', registrationFee: 500, standardFee: 135000, scholarshipPercentage: '29.00%', feesAfterScholarship: 95850, tuitionFeePerYear: 32000, semesterFee: 16000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 96000, duration: '3 Years' },
+    { sn: 5, programName: 'B.Com (Hons) Non PAP', registrationFee: 500, standardFee: 120000, scholarshipPercentage: '25.00%', feesAfterScholarship: 90000, tuitionFeePerYear: 30000, semesterFee: 15000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 90000, duration: '3 Years' },
+    { sn: 6, programName: 'MBA (PAP)', registrationFee: 500, standardFee: 200000, scholarshipPercentage: '21.00%', feesAfterScholarship: 158000, tuitionFeePerYear: 63200, semesterFee: 31600, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 126400, duration: '2 Years' },
+    { sn: 7, programName: 'MBA (Non PAP)', registrationFee: 500, standardFee: 200000, scholarshipPercentage: '35.00%', feesAfterScholarship: 130000, tuitionFeePerYear: 65000, semesterFee: 32500, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 130000, duration: '2 Years' },
+    { sn: 8, programName: 'MCA (PAP)', registrationFee: 500, standardFee: 200000, scholarshipPercentage: '25.00%', feesAfterScholarship: 150000, tuitionFeePerYear: 60000, semesterFee: 30000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 120000, duration: '2 Years' },
+    { sn: 9, programName: 'MCA (Non PAP)', registrationFee: 500, standardFee: 200000, scholarshipPercentage: '35.00%', feesAfterScholarship: 130000, tuitionFeePerYear: 65000, semesterFee: 32500, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 130000, duration: '2 Years' },
+    { sn: 10, programName: 'MBA Premium Non PAP', registrationFee: 500, standardFee: 200000, scholarshipPercentage: '10.00%', feesAfterScholarship: 180000, tuitionFeePerYear: 90000, semesterFee: 45000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 180000, duration: '2 Years' },
+    { sn: 11, programName: 'MSc Data Science Non PAP', registrationFee: 500, standardFee: 160000, scholarshipPercentage: '25.00%', feesAfterScholarship: 120000, tuitionFeePerYear: 60000, semesterFee: 30000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 120000, duration: '2 Years' },
+    { sn: 12, programName: 'MAJMC Non PAP', registrationFee: 500, standardFee: 130000, scholarshipPercentage: '38.50%', feesAfterScholarship: 80000, tuitionFeePerYear: 40000, semesterFee: 20000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 80000, duration: '2 Years' },
+    { sn: 13, programName: 'MA English Non PAP', registrationFee: 500, standardFee: 84000, scholarshipPercentage: '28.60%', feesAfterScholarship: 60000, tuitionFeePerYear: 30000, semesterFee: 15000, examinationFeePerYear: 0, alumniFee: 0, totalProgramFee: 60000, duration: '2 Years' }
+  ],
+  'jaypee-online': []
 };
 
 export interface AmityFeeDetail {
@@ -754,4 +805,37 @@ export const dpuNaviMumbaiFees: DPUNaviMumbaiFeeDetail[] = [
   { sn: 8, course: 'MCA', specialisation: 'General', regFee: 1500, examFee: 0, semFee: 35000, yearlyFee: 70000, oneTime: 140000 }
 ];
 
+export interface JaypeeFee {
+  sn: number;
+  program: string;
+  totalSemesters: string;
+  semesterFee: number;
+  annualFee: number | string;
+  fullCourseFee: number;
+  applicationFee: number;
+  examFeePerSem: number;
+}
 
+export const jaypeeFees: JaypeeFee[] = [
+  { sn: 1, program: 'BBA', totalSemesters: '-', semesterFee: 24000, annualFee: 47000, fullCourseFee: 139000, applicationFee: 1000, examFeePerSem: 1500 },
+  { sn: 2, program: 'MBA', totalSemesters: '-', semesterFee: 44500, annualFee: 88000, fullCourseFee: 175000, applicationFee: 1000, examFeePerSem: 1500 },
+  { sn: 3, program: 'BCA', totalSemesters: '6', semesterFee: 18333, annualFee: 'N/A', fullCourseFee: 119998, applicationFee: 1000, examFeePerSem: 1500 },
+  { sn: 4, program: 'MCA', totalSemesters: '4', semesterFee: 23333, annualFee: 'N/A', fullCourseFee: 99996, applicationFee: 1000, examFeePerSem: 1500 },
+];
+
+export interface JaypeeEmi {
+  sn: number;
+  program: string;
+  paymentPlan: string;
+  amountPerEmi: number;
+  noOfEmis: number;
+}
+
+export const jaypeeEmi: JaypeeEmi[] = [
+  { sn: 1, program: 'BBA', paymentPlan: 'Semester Fee', amountPerEmi: 4000, noOfEmis: 6 },
+  { sn: 2, program: 'BBA', paymentPlan: 'Annual Fee', amountPerEmi: 4700, noOfEmis: 10 },
+  { sn: 3, program: 'BBA', paymentPlan: 'Full Course Fee', amountPerEmi: 7723, noOfEmis: 18 },
+  { sn: 4, program: 'MBA', paymentPlan: 'Semester Fee', amountPerEmi: 7417, noOfEmis: 6 },
+  { sn: 5, program: 'MBA', paymentPlan: 'Annual Fee', amountPerEmi: 8800, noOfEmis: 10 },
+  { sn: 6, program: 'MBA', paymentPlan: 'Full Course Fee', amountPerEmi: 9723, noOfEmis: 18 },
+];

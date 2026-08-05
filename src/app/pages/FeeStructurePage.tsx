@@ -12,7 +12,7 @@ import {
   Info,
   Download
 } from 'lucide-react';
-import { universities, universityDetailedFees, FeeDetail, amityDetailedFees, AmityFeeDetail, dyPatilDetailedFees, dpuNaviMumbaiFees } from '../data/universities';
+import { universities, universityDetailedFees, FeeDetail, amityDetailedFees, AmityFeeDetail, dyPatilDetailedFees, dpuNaviMumbaiFees, jaypeeFees, jaypeeEmi } from '../data/universities';
 
 // Generate URL-friendly slug from university name
 function generateSlug(name: string): string {
@@ -74,6 +74,8 @@ export function FeeStructurePage() {
   const isAlliance = university.id === 'alliance-university-online';
   const isUpes = university.id === 'upes-online-university';
   const isChrist = university.id === 'christ-university-online';
+  const isShoolini = university.id === 'shoolini';
+  const isJaypee = university.id === 'jaypee-online';
 
   const christFees = [
     { program: 'BCom (3 Years)', totalFee: '₹1,60,000', installments: [
@@ -1834,6 +1836,140 @@ export function FeeStructurePage() {
                   </div>
                 </CardContent>
               </Card>
+            ) : isShoolini ? (
+              /* Program-wise Fees Table for Shoolini */
+              <Card className="overflow-hidden">
+                <CardHeader className="border-b border-gray-100 bg-white">
+                  <CardTitle className="text-2xl flex items-center gap-2 text-[#2B5BA6]">
+                    <IndianRupee className="h-6 w-6 text-[#FF7B35]" />
+                    Program-wise Fee Structure
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="p-0">
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-left border-collapse min-w-[1200px]">
+                      <thead>
+                        <tr className="bg-gray-50 text-gray-700 uppercase text-[11px] font-bold tracking-wider border-b border-gray-200">
+                          <th className="py-4 px-4 font-bold text-gray-500 whitespace-nowrap">Programs</th>
+                          <th className="py-4 px-4 font-bold text-gray-700 whitespace-nowrap">Sub-Program</th>
+                          <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Application Fees</th>
+                          <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Standard/Regular Fee</th>
+                          <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Scholarship Applicable</th>
+                          <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Fees after Scholarship</th>
+                          <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Total Fees</th>
+                          <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Annual Fees</th>
+                          <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Semester Fees</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-gray-100 text-sm">
+                        {currentDetailedFees.map((row) => {
+                          const getMainProgram = (name: string) => {
+                            if (name.startsWith('BBA')) return 'BBA';
+                            if (name.startsWith('BCA')) return 'BCA';
+                            if (name.startsWith('B.Com')) return 'B.Com (Hons)';
+                            if (name.startsWith('MBA Premium')) return 'MBA Premium';
+                            if (name.startsWith('MBA')) return 'MBA';
+                            if (name.startsWith('MCA')) return 'MCA';
+                            if (name.startsWith('MSc Data Science')) return 'MSc Data Science';
+                            if (name.startsWith('MAJMC')) return 'MAJMC';
+                            if (name.startsWith('MA English')) return 'MA English';
+                            return name;
+                          };
+                          const mainProg = getMainProgram(row.programName);
+                          return (
+                            <tr key={row.sn} className="hover:bg-gray-50/50 transition-colors">
+                              <td className="py-4 px-4 font-bold text-gray-900 whitespace-nowrap">{mainProg}</td>
+                              <td className="py-4 px-4 font-medium text-gray-700 whitespace-nowrap">{row.programName}</td>
+                              <td className="py-4 px-4 text-right text-gray-700">₹{row.registrationFee?.toLocaleString('en-IN') || 0}</td>
+                              <td className="py-4 px-4 text-right text-gray-700">₹{row.standardFee?.toLocaleString('en-IN') || 0}</td>
+                              <td className="py-4 px-4 text-right text-green-600 font-medium">{row.scholarshipPercentage || '-'}</td>
+                              <td className="py-4 px-4 text-right text-gray-700 font-semibold">₹{row.feesAfterScholarship?.toLocaleString('en-IN') || 0}</td>
+                              <td className="py-4 px-4 text-right font-extrabold text-[#FF7B35] text-[15px]">₹{row.totalProgramFee.toLocaleString('en-IN')}</td>
+                              <td className="py-4 px-4 text-right text-[#2B5BA6] font-semibold">₹{row.tuitionFeePerYear.toLocaleString('en-IN')}</td>
+                              <td className="py-4 px-4 text-right text-[#2B5BA6] font-medium">₹{row.semesterFee?.toLocaleString('en-IN') || 0}</td>
+                            </tr>
+                          );
+                        })}
+                      </tbody>
+                    </table>
+                  </div>
+                </CardContent>
+                </Card>
+            ) : isJaypee ? (
+              /* Program-wise Fees Table for Jaypee */
+              <div className="space-y-6">
+                <Card className="overflow-hidden">
+                  <CardHeader className="border-b border-gray-100 bg-white">
+                    <CardTitle className="text-2xl flex items-center gap-2 text-[#2B5BA6]">
+                      <IndianRupee className="h-6 w-6 text-[#FF7B35]" />
+                      Program-wise Fee Structure
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent className="p-0">
+                    <div className="overflow-x-auto">
+                      <table className="w-full text-left border-collapse min-w-[800px]">
+                        <thead>
+                          <tr className="bg-gray-50 text-gray-700 uppercase text-[11px] font-bold tracking-wider border-b border-gray-200">
+                            <th className="py-4 px-4 font-bold text-gray-500 whitespace-nowrap">Program</th>
+                            <th className="py-4 px-4 font-bold text-gray-700 whitespace-nowrap">Total Semesters</th>
+                            <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Semester Fee</th>
+                            <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Annual Fee</th>
+                            <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Full Course Fee</th>
+                            <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">One-Time Application Fee</th>
+                            <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Exam Fee (Per Sem)</th>
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-gray-100 text-sm">
+                          {jaypeeFees.map((row) => (
+                            <tr key={row.sn} className="hover:bg-gray-50/50 transition-colors">
+                              <td className="py-4 px-4 font-bold text-gray-900 whitespace-nowrap">{row.program}</td>
+                              <td className="py-4 px-4 font-medium text-gray-700">{row.totalSemesters}</td>
+                              <td className="py-4 px-4 text-right text-gray-700 font-semibold">₹{row.semesterFee.toLocaleString('en-IN')}</td>
+                              <td className="py-4 px-4 text-right text-gray-700 font-semibold">{typeof row.annualFee === 'number' ? `₹${row.annualFee.toLocaleString('en-IN')}` : row.annualFee}</td>
+                              <td className="py-4 px-4 text-right font-extrabold text-[#FF7B35] text-[15px]">₹{row.fullCourseFee.toLocaleString('en-IN')}</td>
+                              <td className="py-4 px-4 text-right text-gray-700">₹{row.applicationFee.toLocaleString('en-IN')}</td>
+                              <td className="py-4 px-4 text-right text-[#2B5BA6] font-medium">₹{row.examFeePerSem.toLocaleString('en-IN')}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="overflow-hidden border-t-4 border-[#2B5BA6]">
+                  <CardHeader className="border-b border-gray-100 bg-blue-50/50">
+                    <CardTitle className="text-xl flex items-center gap-2 text-[#2B5BA6]">
+                      <CreditCard className="h-5 w-5 text-[#FF7B35]" />
+                      Zero Cost EMI Breakdown (BBA & MBA)
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent className="p-0">
+                    <div className="overflow-x-auto">
+                      <table className="w-full text-left border-collapse min-w-[600px]">
+                        <thead>
+                          <tr className="bg-white text-gray-700 uppercase text-[11px] font-bold tracking-wider border-b border-gray-200">
+                            <th className="py-4 px-4 font-bold text-gray-500 whitespace-nowrap">Program</th>
+                            <th className="py-4 px-4 font-bold text-gray-700 whitespace-nowrap">Payment Plan</th>
+                            <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">Amount per EMI</th>
+                            <th className="py-4 px-4 font-bold text-right text-gray-700 whitespace-nowrap">No. of EMIs</th>
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-gray-100 text-sm">
+                          {jaypeeEmi.map((row) => (
+                            <tr key={row.sn} className="hover:bg-blue-50/30 transition-colors">
+                              <td className="py-4 px-4 font-bold text-gray-900">{row.program}</td>
+                              <td className="py-4 px-4 font-medium text-gray-700">{row.paymentPlan}</td>
+                              <td className="py-4 px-4 text-right text-[#FF7B35] font-bold text-[15px]">₹{row.amountPerEmi.toLocaleString('en-IN')}</td>
+                              <td className="py-4 px-4 text-right text-[#2B5BA6] font-semibold">{row.noOfEmis}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
             ) : (
               /* Program-wise Fees Table for Galgotias & others */
               <Card className="overflow-hidden">
